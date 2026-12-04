@@ -46,3 +46,9 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+# Локальные данные ДЗ-4
+data/*.sqlite
+reports/raw/
+
+!reports/week.csv
